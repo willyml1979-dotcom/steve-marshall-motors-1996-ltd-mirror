@@ -1,7 +1,7 @@
 {
   "dealership": "Steve Marshall Motors 1996 Ltd",
-  "generated_at": "2026-11-18T21:47:49",
-  "vehicle_count": 142,
+  "generated_at": "2026-12-10T14:28:07",
+  "vehicle_count": 145,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -294,6 +294,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Lincoln Navigator 2021 for salein Campbell River",
+      "vin": "5LMJJ2LT7MEL06326",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/42ba714049ac.html",
+      "condition": "new",
+      "price": 58330.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2016 Ford F-350 LARIAT*6.2L V8 PERFORMANCE*6-SPD AUTO.TRANSMISSION*4X4*INTERGRATED TRAILER BRAKE CONTROLLERin Campbell River",
       "vin": "1FT8X3B66GEA06920",
       "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/used/0ca111f548b3.html",
@@ -459,28 +467,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford Mustang ",
-      "vin": "1FA6P8CF6M5103166",
-      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/d9b869c3c754.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "Mustang",
-      "condition": "new",
-      "price": 34498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Lincoln Navigator ",
-      "vin": "5LMJJ2LT7MEL06326",
-      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/42ba714049ac.html",
-      "year": 2021,
-      "make": "Lincoln",
-      "model": "Navigator",
-      "condition": "new",
-      "price": 63498.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Nissan Kicks SV*1.6L PERFORMANCE*NISSAN SAFTEY SHIELD360*XTRONIC CVT TRANSMISSION*APPLE CAR PLAYin Campbell River",
       "vin": "3N1CP5CV1ML526291",
       "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/used/957a1e44f7ff.html",
@@ -489,17 +475,6 @@
       "model": "Kicks SV*1.6L PERFORMANCE*NISSAN SAFTEY SHIELD360*XTRONIC CVT TRANSMISSION*APPLE CAR PLAYin Campbell River",
       "condition": "used",
       "price": 18210.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Volkswagen Golf ",
-      "vin": "3VWG57AU5MM010341",
-      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/beaeef43466b.html",
-      "year": 2021,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "new",
-      "price": 22999.0,
       "price_currency": "CAD"
     },
     {
@@ -909,6 +884,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Ford Bronco Big Bend-222A BLACK DIAMOND PACKAGE-HARD TOPin Campbell River",
+      "vin": "1FMEE7BH8TLB17214",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/4ba1ab3490ae.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Big Bend-222A BLACK DIAMOND PACKAGE-HARD TOPin Campbell River",
+      "condition": "new",
+      "price": 59185.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Ford Bronco Sport Outer Banks Tech Pack *Power Moonroofin Campbell River",
       "vin": "3FMCR9CN9TRE37316",
       "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/6dc21a80ebae.html",
@@ -1027,6 +1013,17 @@
       "model": "Bronco Sport BADLANDS*2.0L ECOBOOST*POWER MOONROOF*BADLANDS TECH PACKAGE*4X4in Campbell River",
       "condition": "new",
       "price": 49280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford Bronco Sport BIG BEND - 1.5L ECOBOOST ENGINE - BLACK APPEARANCE PKGin Campbell River",
+      "vin": "3FMCR9BN3TRF42161",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/8266761db236.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 38335.0,
       "price_currency": "CAD"
     },
     {
@@ -1151,14 +1148,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford F-150 XLT*301A*BSW ALL TERRAIN TIRES*BLACK APPEARANCE PKG*GLOSS BLK WHEELS*TRAILER BRAKE CONTROLLERin Campbell River",
+      "name": "New 2026 Ford F-150 XLT-301A-BSW ALL TERRAIN TIRES-BLACK APPEARANCE PKG-GLOSS BLK WHEELS-TRAILER BRAKE CONTROLLERin Campbell River",
       "vin": "1FTEW3LP6TFB71366",
       "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/6aa7d3c4feb6.html",
       "year": 2026,
       "make": "Ford",
-      "model": "F-150 XLT*301A*BSW ALL TERRAIN TIRES*BLACK APPEARANCE PKG*GLOSS BLK WHEELS*TRAILER BRAKE CONTROLLERin Campbell River",
+      "model": "F-150 XLT-301A-BSW ALL TERRAIN TIRES-BLACK APPEARANCE PKG-GLOSS BLK WHEELS-TRAILER BRAKE CONTROLLERin Campbell River",
       "condition": "new",
-      "price": 55795.0,
+      "price": 56795.0,
       "price_currency": "CAD"
     },
     {
@@ -1228,47 +1225,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick XLT 301A AWD 2.5L HYBRID *LUXURY PACKAGEin Campbell River",
-      "vin": "3FTTW8J34TRB27695",
-      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/f2e143e34c3d.html",
+      "name": "New 2026 Ford F-150 STX - 2.7L ECOBOOST ENGINE - 10 SPD AUTO.TRANSMISSIONin Campbell River",
+      "vin": "1FTEW2LPXTKF22653",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/5ebe1801e5f6.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Maverick XLT 301A AWD 2.5L HYBRID *LUXURY PACKAGEin Campbell River",
+      "model": "F-150",
       "condition": "new",
-      "price": 43345.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Maverick XLT 301A AWD HYBRID *LUXURY PACKAGEin Campbell River",
-      "vin": "3FTTW8J31TRB26844",
-      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/0fbd4a55befb.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick XLT 301A AWD HYBRID *LUXURY PACKAGEin Campbell River",
-      "condition": "new",
-      "price": 43345.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Maverick XL*102A * AWD * 2.0L ECOBOOSTin Campbell River",
-      "vin": "3FTTW8BA9TRB28581",
-      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/4377cb53fd80.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 37445.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Maverick XLT*301A*2.5L HYBRID*AWDin Campbell River",
-      "vin": "3FTTW8J36TRB42327",
-      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/ed32cfea38c4.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 42245.0,
+      "price": 56065.0,
       "price_currency": "CAD"
     },
     {
@@ -1280,6 +1244,17 @@
       "model": "Maverick",
       "condition": "new",
       "price": 40495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford Maverick XLT LUXURY PKG - 2.5L HYBRID ENGINE - POWER 8 WAY DRIVERS SEATin Campbell River",
+      "vin": "3FTTW8H31TRB29507",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/dbc325e934b4.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "new",
+      "price": 41199.0,
       "price_currency": "CAD"
     },
     {
@@ -1426,6 +1401,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Ford Ranger XLT - 2.7L ECOBOOST ENGINE - FX4 OFF-ROAD PKG - BLACK RUNNING BOARDS - TRAILER TOW PKGin Campbell River",
+      "vin": "1FTER4HP5TLE61069",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/7cc00cd2bf03.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Ranger",
+      "condition": "new",
+      "price": 52420.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Ford Super Duty F-350 SRW ",
       "vin": "1FT8W3BMXTEE63273",
       "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/02eb4a26fff0.html",
@@ -1456,6 +1442,50 @@
       "model": "Super Duty",
       "condition": "new",
       "price": 138644.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Bronco Sport OUTER BANKS-1.5L ECOBOOST ENGINE-OUTER BANKS TECH PACKAGEin Campbell River",
+      "vin": "3FMCR9CN2VRE04564",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/297a034a92bf.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport OUTER BANKS-1.5L ECOBOOST ENGINE-OUTER BANKS TECH PACKAGEin Campbell River",
+      "condition": "new",
+      "price": 45710.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Explorer ACTIVE-TWIN PANEL MOONROOF-ACTIVE COMFORT PKG-20\"CARBON GRAY-PTD 10-SPK WHEELS-CARGO MANAGEMENT SYSTin Campbell River",
+      "vin": "1FMUK8DH4VGA07067",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/1c9fa72fa00f.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer ACTIVE-TWIN PANEL MOONROOF-ACTIVE COMFORT PKG-20\"CARBON GRAY-PTD 10-SPK WHEELS-CARGO MANAGEMENT SYSTin Campbell River",
+      "condition": "new",
+      "price": 57865.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Explorer ACTIVE*2.3L ECOBOOST I-4 ENGINE*TWIN PANEL MOONROOF* LED FOG LAMPS*HEATED STEERING WHEELin Campbell River",
+      "vin": "1FMUK8DH9VGA60198",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/60da9ec2665d.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer ACTIVE*2.3L ECOBOOST I-4 ENGINE*TWIN PANEL MOONROOF* LED FOG LAMPS*HEATED STEERING WHEELin Campbell River",
+      "condition": "new",
+      "price": 57045.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Maverick XLT-2.5L HYBRID ENGINE-4K TOW PKG-XLT LUXURY PKG-FORD COPILOT360in Campbell River",
+      "vin": "3FTTW8J38VRA19843",
+      "url": "https://willyml1979-dotcom.github.io/steve-marshall-motors-1996-ltd-mirror/new/b0a04c3356be.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick XLT-2.5L HYBRID ENGINE-4K TOW PKG-XLT LUXURY PKG-FORD COPILOT360in Campbell River",
+      "condition": "new",
+      "price": 45795.0,
       "price_currency": "CAD"
     }
   ]
